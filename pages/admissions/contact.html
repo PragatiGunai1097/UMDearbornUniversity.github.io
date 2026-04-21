@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | UM-Dearborn</title>
+  <link rel="stylesheet" href="../../css/styles.css" />
+  <style>
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; font-weight: 600; font-size: 14px; color: var(--navy); margin-bottom: 6px; font-family: 'Montserrat', sans-serif; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%; padding: 12px 16px; border: 2px solid #e0e0e0; border-radius: 6px;
+      font-size: 15px; font-family: 'Open Sans', sans-serif; transition: border-color 0.3s;
+      background: #fff; color: var(--text-dark); outline: none;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--blue); }
+    .form-group textarea { resize: vertical; min-height: 120px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  </style>
+</head>
+<body>
+<div id="header-placeholder" data-active="admissions"></div>
+
+<section class="page-banner">
+  <div class="page-banner-inner">
+    <div class="breadcrumb">
+      <a href="../../index.html">Home</a><span>&#8250;</span>
+      <span style="color:#fff;">Contact Us</span>
+    </div>
+    <h1>Contact <span>UM-Dearborn</span></h1>
+    <p>We're here to help you find answers, plan your visit, and navigate your path to a Michigan degree.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="info-row">
+      <div class="animate-slide-left">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">We'd Love to<br><span>Hear From You</span></h2>
+        <form style="margin-top:24px;" onsubmit="event.preventDefault();document.getElementById('form-success').style.display='block';this.reset();">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name *</label>
+              <input type="text" id="fname" placeholder="Your first name" required />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name *</label>
+              <input type="text" id="lname" placeholder="Your last name" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="(555) 555-5555" />
+          </div>
+          <div class="form-group">
+            <label for="interest">I'm interested in...</label>
+            <select id="interest">
+              <option value="">Select one</option>
+              <option>Undergraduate Admissions</option>
+              <option>Graduate Admissions</option>
+              <option>Financial Aid</option>
+              <option>Campus Tour</option>
+              <option>Academic Programs</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" placeholder="How can we help you?" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;justify-content:center;font-size:16px;padding:16px;">Send Message &#8594;</button>
+          <div id="form-success" style="display:none;margin-top:20px;padding:20px;background:#e8f5e9;border-radius:8px;border-left:4px solid #2e7d32;color:#1b5e20;">
+            &#10003; Thank you! Your message has been sent. We'll get back to you within 1-2 business days.
+          </div>
+        </form>
+      </div>
+      <div class="animate-slide-right">
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <div class="card" style="border-top:4px solid var(--navy);">
+            <div class="card-body" style="padding:28px;">
+              <h3 style="font-family:'Montserrat',sans-serif;font-size:18px;font-weight:700;color:var(--navy);margin-bottom:16px;">&#127979; Admissions Office</h3>
+              <p style="font-size:14px;color:var(--text-light);line-height:1.8;">Student Center Building, Room 1010<br>4901 Evergreen Rd, Dearborn, MI 48128<br><br><strong>Phone:</strong> 313-593-5100<br><strong>Email:</strong> admissions@umdearborn.edu<br><br><strong>Hours:</strong> Mon–Fri 8am–5pm</p>
+            </div>
+          </div>
+          <div class="card" style="border-top:4px solid var(--blue);">
+            <div class="card-body" style="padding:28px;">
+              <h3 style="font-family:'Montserrat',sans-serif;font-size:18px;font-weight:700;color:var(--navy);margin-bottom:16px;">&#128218; Financial Aid Office</h3>
+              <p style="font-size:14px;color:var(--text-light);line-height:1.8;">Student Center Building, Room 1020<br><strong>Phone:</strong> 313-593-5300<br><strong>Email:</strong> finaid@umdearborn.edu<br><br><strong>Hours:</strong> Mon–Fri 8:30am–4:30pm</p>
+            </div>
+          </div>
+          <div class="card" style="border-top:4px solid var(--maize);">
+            <div class="card-body" style="padding:28px;">
+              <h3 style="font-family:'Montserrat',sans-serif;font-size:18px;font-weight:700;color:var(--navy);margin-bottom:16px;">&#128222; Main Campus</h3>
+              <p style="font-size:14px;color:var(--text-light);line-height:1.8;">General Information: 313-593-5000<br>Campus Police: 313-593-5333 (emergency)<br>IT Help Desk: 313-593-1234</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="../../js/components.js"></script>
+<script src="../../js/main.js"></script>
+</body>
+</html>

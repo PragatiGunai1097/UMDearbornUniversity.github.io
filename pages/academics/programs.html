@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programs & Majors | UM-Dearborn Academics</title>
+  <link rel="stylesheet" href="../../css/styles.css" />
+</head>
+<body>
+<div id="header-placeholder" data-active="academics"></div>
+
+<section class="page-banner">
+  <div class="page-banner-inner">
+    <div class="breadcrumb">
+      <a href="../../index.html">Home</a><span>&#8250;</span>
+      <a href="index.html">Academics</a><span>&#8250;</span>
+      <span style="color:#fff;">Programs & Majors</span>
+    </div>
+    <h1>Programs & <span>Majors</span></h1>
+    <p>Over 100 undergraduate and graduate degree programs — find your passion and build your future.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="search-box" style="margin:0 auto 48px;max-width:600px;">
+      <input type="text" id="programSearch" placeholder="Search programs..." oninput="filterPrograms()" />
+      <button>&#128269;</button>
+    </div>
+
+    <div class="tab-system">
+      <div class="tab-nav">
+        <button class="tab-btn active" data-tab="eng">Engineering & CS</button>
+        <button class="tab-btn" data-tab="bus">Business</button>
+        <button class="tab-btn" data-tab="arts">Arts & Sciences</button>
+        <button class="tab-btn" data-tab="edu">Education</button>
+      </div>
+
+      <div class="tab-panel active" id="eng">
+        <div class="cards-grid" id="eng-grid">
+          <div class="card animate-fade-up" style="border-top:3px solid var(--navy);">
+            <div class="card-body">
+              <span class="badge badge-navy">B.S.</span>
+              <h3 style="margin-top:8px;">Computer Science</h3>
+              <p>Software development, algorithms, AI, cybersecurity, and data science. One of our most popular programs with strong industry demand.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+          <div class="card animate-fade-up delay-1" style="border-top:3px solid var(--navy);">
+            <div class="card-body">
+              <span class="badge badge-navy">B.S.E.</span>
+              <h3 style="margin-top:8px;">Mechanical Engineering</h3>
+              <p>Design, analysis, and manufacturing systems with a strong focus on automotive and advanced manufacturing applications.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+          <div class="card animate-fade-up delay-2" style="border-top:3px solid var(--navy);">
+            <div class="card-body">
+              <span class="badge badge-navy">B.S.E.</span>
+              <h3 style="margin-top:8px;">Electrical Engineering</h3>
+              <p>Electronics, power systems, telecommunications, and embedded systems with hands-on lab experience from day one.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+          <div class="card animate-fade-up" style="border-top:3px solid var(--navy);">
+            <div class="card-body">
+              <span class="badge badge-navy">B.S.E.</span>
+              <h3 style="margin-top:8px;">Industrial & Systems Engineering</h3>
+              <p>Optimize complex systems and processes. Graduates are in high demand across manufacturing, healthcare, and logistics.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+          <div class="card animate-fade-up delay-1" style="border-top:3px solid var(--navy);">
+            <div class="card-body">
+              <span class="badge badge-navy">B.S.</span>
+              <h3 style="margin-top:8px;">Data Science</h3>
+              <p>Statistics, machine learning, and big data analysis. Interdisciplinary program with tracks in business, health, and engineering.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+          <div class="card animate-fade-up delay-2" style="border-top:3px solid var(--navy);">
+            <div class="card-body">
+              <span class="badge badge-navy">B.S.</span>
+              <h3 style="margin-top:8px;">Cybersecurity</h3>
+              <p>Network security, digital forensics, ethical hacking, and information assurance in an increasingly connected world.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="bus">
+        <div class="cards-grid">
+          <div class="card animate-fade-up" style="border-top:3px solid var(--blue);">
+            <div class="card-body">
+              <span class="badge badge-blue">B.B.A.</span>
+              <h3 style="margin-top:8px;">Business Administration</h3>
+              <p>A broad foundation in business with specializations in finance, marketing, management, and entrepreneurship.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+          <div class="card animate-fade-up delay-1" style="border-top:3px solid var(--blue);">
+            <div class="card-body">
+              <span class="badge badge-blue">B.S.</span>
+              <h3 style="margin-top:8px;">Finance</h3>
+              <p>Investment, corporate finance, financial planning, and economics. Strong industry connections to Detroit's financial sector.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+          <div class="card animate-fade-up delay-2" style="border-top:3px solid var(--blue);">
+            <div class="card-body">
+              <span class="badge badge-blue">M.B.A.</span>
+              <h3 style="margin-top:8px;">Master of Business Admin</h3>
+              <p>AACSB-accredited MBA with full-time, part-time, and online options. Specializations in analytics, leadership, and more.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+          <div class="card animate-fade-up" style="border-top:3px solid var(--blue);">
+            <div class="card-body">
+              <span class="badge badge-blue">B.S.</span>
+              <h3 style="margin-top:8px;">Supply Chain Management</h3>
+              <p>Logistics, procurement, and operations management. Dearborn's automotive heritage makes this a natural specialty.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="arts">
+        <div class="cards-grid">
+          <div class="card animate-fade-up" style="border-top:3px solid var(--maize);">
+            <div class="card-body">
+              <span class="badge badge-maize">B.S.</span>
+              <h3 style="margin-top:8px;">Psychology</h3>
+              <p>Human behavior, cognition, and mental health. Strong preparation for graduate school or careers in counseling, HR, and research.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+          <div class="card animate-fade-up delay-1" style="border-top:3px solid var(--maize);">
+            <div class="card-body">
+              <span class="badge badge-maize">B.S.</span>
+              <h3 style="margin-top:8px;">Biology</h3>
+              <p>Pre-medicine, biomedical research, ecology, and biotechnology tracks available in a fully equipped research environment.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+          <div class="card animate-fade-up delay-2" style="border-top:3px solid var(--maize);">
+            <div class="card-body">
+              <span class="badge badge-maize">B.A.</span>
+              <h3 style="margin-top:8px;">Communications</h3>
+              <p>Media studies, public relations, journalism, and digital communication for careers in the fast-evolving media landscape.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="edu">
+        <div class="cards-grid">
+          <div class="card animate-fade-up" style="border-top:3px solid var(--navy);">
+            <div class="card-body">
+              <span class="badge badge-navy">B.S.Ed.</span>
+              <h3 style="margin-top:8px;">Elementary Education</h3>
+              <p>Prepare to teach K–8 with a comprehensive curriculum grounded in child development, literacy, and inclusive practices.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+          <div class="card animate-fade-up delay-1" style="border-top:3px solid var(--navy);">
+            <div class="card-body">
+              <span class="badge badge-navy">M.Ed.</span>
+              <h3 style="margin-top:8px;">Educational Leadership</h3>
+              <p>Advance your career with an M.Ed. in Educational Leadership, designed for practicing teachers and administrators.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+          <div class="card animate-fade-up delay-2" style="border-top:3px solid var(--navy);">
+            <div class="card-body">
+              <span class="badge badge-navy">B.S.Ed.</span>
+              <h3 style="margin-top:8px;">Special Education</h3>
+              <p>Serve students with diverse learning needs. UM-Dearborn's special education program is among Michigan's best.</p>
+              <a href="#" class="card-link">Learn More &#8594;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+<script src="../../js/components.js"></script>
+<script src="../../js/main.js"></script>
+</body>
+</html>
