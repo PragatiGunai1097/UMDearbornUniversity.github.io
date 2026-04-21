@@ -303,22 +303,36 @@ function getFooterHTML() {
     if (window.__umdWidgetsScheduled) return;
     window.__umdWidgetsScheduled = true;
 
-    var path = window.location.pathname;
-    var segs = path.split('/').filter(Boolean);
-    var isFile = /\.[a-zA-Z0-9]+$/.test(segs[segs.length - 1] || '');
-    var depth  = isFile ? segs.length - 1 : segs.length;
-    var prefix = depth > 0 ? '../'.repeat(depth) : '';
+    // 1) Try to find this script's location (works on GitHub Pages and any host)
+var jsBase = '';
+var scripts = document.getElementsByTagName('script');
+for (var i = 0; i < scripts.length; i++){
+  var m = (scripts[i].src || '').match(/^(.*\/js\/)components\.js(\?.*)?$/);
+  if (m){ jsBase = m[1]; break; }
+}
 
-    function loadAll(){
-      if (window.__umdWidgetsLoaded) return;
-      window.__umdWidgetsLoaded = true;
-      ['js/accessibility.js','js/chatbot.js','js/search.js','js/translate.js'].forEach(function(src){
-        var el = document.createElement('script');
-        el.src = prefix + src;
-        el.defer = true;
-        document.head.appendChild(el);
-      });
-    }
+// 2) Fallback: old depth-based prefix (kept as a safety net)
+if (!jsBase){
+  var path = window.location.pathname;
+  var segs = path.split('/').filter(Boolean);
+  var isFile = /\.[a-zA-Z0-9]+$/.test(segs[segs.length - 1] || '');
+  var depth  = isFile ? segs.length - 1 : segs.length;
+  jsBase = (depth > 0 ? '../'.repeat(depth) : '') + 'js/';
+}
+
+function loadAll(){
+  if (window.__umdWidgetsLoaded) return;
+  window.__umdWidgetsLoaded = true;
+  ['accessibility.js','chatbot.js','search.js','translate.js'].forEach(function(file){
+    var el = document.createElement('script');
+    el.src = jsBase + file;
+    el.defer = true;
+    document.head.appendChild(el);
+  });
+}
+
+
+
 
     function whenLoaderGone(){
       var loader = document.getElementById('page-loader');
